@@ -1,9 +1,14 @@
-# Academic Activity Management System (C)
+# Academic Activity Management System
 
-Console-based academic activity management application written in C for the Introduction to C Programming module.
+A lightweight console-based application in C for tracking, organizing, and managing academic activities, schedules, and student records.
 
-## Contents
-- `C Programming Compiler/` — C source files and compiled executables for managing academic activities.
+## Key Features
+- Menu-driven command-line interface for creating, viewing, and updating activity records
+- File-based persistence for storing activity data across sessions
+- Input validation and structured record management
+
+## Project Structure
+- `C Programming Compiler/` — C source files and compiled binaries
 
 ## Tech Stack
-- C
+- C (Standard Library)
