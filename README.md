@@ -1,10 +1,9 @@
 # Academic Activity Management System (C)
 
-A lightweight console application engineered in C to manage student activity registrations, utilizing advanced memory pointers and file structures.
+Console-based academic activity management application written in C for the Introduction to C Programming module.
 
-## Features
-* Secure multi-role authentication systems.
-* Modular logic to efficiently aggregate academic profiles and assign dynamic module points.
-* Memory management using pointers and standard File I/O for persistent records.
+## Contents
+- `C Programming Compiler/` — C source files and compiled executables for managing academic activities.
 
-*Academic Project - Year 1*
+## Tech Stack
+- C
