@@ -5,7 +5,7 @@
 #include <time.h>
 #include <ctype.h>
 
-//Mohammed Rasheed Yehia AL Haddad TP072509
+//Mohammed Rasheed Yehia AL Haddad
 void displayTitle();
 void mainMenu();
 bool login();

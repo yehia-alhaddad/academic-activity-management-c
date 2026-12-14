@@ -1,14 +1,34 @@
-# Academic Activity Management System
+# Academic Activity Management System (C)
 
-A lightweight console-based application in C for tracking, organizing, and managing academic activities, schedules, and student records.
+A role-based console application written in C for managing academic activities, user accounts, and student enrollments using flat-file persistence.
 
-## Key Features
-- Menu-driven command-line interface for creating, viewing, and updating activity records
-- File-based persistence for storing activity data across sessions
-- Input validation and structured record management
+## Implemented Features
+- **Authentication & Registration:** User login and registration (`login.c`, `Assignment2.c`) with auto-generated student IDs.
+- **Role-Based Menus:** Separate workflows for **Admin**, **Program Leader** (`leader.c`), **Program Coordinator**, and **Student** (`student.c`).
+- **File Persistence:** Reads and writes structured records across `data/*.txt` (row tokenization, module/activity code mapping, and row deletion).
 
-## Project Structure
-- `C Programming Compiler/` — C source files and compiled binaries
+## Repository Structure
+``text
+├── src/
+│   ├── Assignment2.c      # Core system entry point, menus, and role routing
+│   ├── login.c            # Authentication logic
+│   ├── leader.c           # Program leader operations
+│   ├── student.c          # Student role operations
+│   └── ...                # Supporting C modules
+├── data/
+│   ├── Login.txt
+│   ├── StudentAccounts.txt
+│   ├── accountadmin.txt
+│   ├── activitycoord.txt
+│   └── student.txt
+└── README.md
+``
 
-## Tech Stack
-- C (Standard Library)
+## Build & Run
+``bash
+gcc src/Assignment2.c -o activity_manager
+./activity_manager
+``
+
+## Team
+Developed with Mohammed Rasheed Yehia Al Haddad and Yehia Rasheed Yehia Al Haddad.
